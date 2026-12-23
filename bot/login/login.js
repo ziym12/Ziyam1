@@ -10,7 +10,7 @@ const readline = defaultRequire("readline");
 const fs = defaultRequire("fs-extra");
 const QRCodeReader = defaultRequire("qrcode-reader");
 const Canvas = defaultRequire("canvas");
-const fcaPackageName = "fca-nx";
+const fcaPackageName = "fca-riyad";
 const fca = defaultRequire(fcaPackageName);
 
 function printBootBanner() {
